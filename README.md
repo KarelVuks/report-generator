@@ -11,18 +11,6 @@ Automated system for downloading  reports from RSS news feeds.
 ✅ **State Tracking** - H2 database prevents duplicate downloads  
 ✅ **File Validation** - Size limits and extension filtering  
 
-## Quick Start
-
-### Build
-```bash
-./mvnw clean package
-```
-
-### Run Tests
-```bash
-./mvnw test
-```
-
 ## How It Works
 
 1. **Fetch RSS Feed** - Downloads and parses RSS feed from configured URL
